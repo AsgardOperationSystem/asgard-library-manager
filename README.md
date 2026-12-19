@@ -1,3 +1,5 @@
+> **Archived on 2026-12-19.** Asgard OS moved off GitHub to its developer's own server; this repository no longer gets updates.
+
 # Asgard Library Manager
 
 Manage the games on an [AYN Thor](https://github.com/AsgardOperationSystem/asgardos) running Asgard OS from a browser on
